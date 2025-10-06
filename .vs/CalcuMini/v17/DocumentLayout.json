@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\JDOL6\\source\\repos\\CalcuMini\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E2EF2C15-83E0-4CCC-903B-690A70D8FEF0}|CalcuMini\\CalcuMini.csproj|c:\\users\\jdol6\\source\\repos\\calcumini\\calcumini\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E2EF2C15-83E0-4CCC-903B-690A70D8FEF0}|CalcuMini\\CalcuMini.csproj|solutionrelative:calcumini\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2EF2C15-83E0-4CCC-903B-690A70D8FEF0}|CalcuMini\\CalcuMini.csproj|c:\\users\\jdol6\\source\\repos\\calcumini\\calcumini\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2EF2C15-83E0-4CCC-903B-690A70D8FEF0}|CalcuMini\\CalcuMini.csproj|solutionrelative:calcumini\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\JDOL6\\source\\repos\\CalcuMini\\CalcuMini\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "CalcuMini\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\JDOL6\\source\\repos\\CalcuMini\\CalcuMini\\MainPage.xaml.cs",
+              "RelativeToolTip": "CalcuMini\\MainPage.xaml.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAmwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T19:15:11.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\JDOL6\\source\\repos\\CalcuMini\\CalcuMini\\MainPage.xaml",
+              "RelativeDocumentMoniker": "CalcuMini\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\JDOL6\\source\\repos\\CalcuMini\\CalcuMini\\MainPage.xaml",
+              "RelativeToolTip": "CalcuMini\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-05T19:15:00.668Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
